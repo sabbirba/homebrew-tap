@@ -1,20 +1,20 @@
 class Preprinttui < Formula
   desc "Interactive Terminal User Interface for PreConnect printer"
   homepage "https://preconnect.app"
-  version "0.1.16"
+  version "0.1.17"
   license "GPL-3.0-only"
 
   on_macos do
     if Hardware::CPU.arm?
       url "https://github.com/sabbirba/preprinttui/releases/download/v#{version}/preprinttui-macos-arm64.tar.gz"
-      sha256 "81535dfd8885f0bd6f7f947a138ea38383f522e93f6de64c345dd4a27948b976"
+      sha256 "2c8de8bd1733f338216d91f1f22b150948974b3096cc815b2419b9675d340c41"
     end
   end
 
   on_linux do
     if Hardware::CPU.intel?
       url "https://github.com/sabbirba/preprinttui/releases/download/v#{version}/preprinttui-linux-musl-x86_64.tar.gz"
-      sha256 "2c3fb478b1098c19c343180e984702189a1a2870e322a344e8998a590de68f90"
+      sha256 "e87d6c0d0075b68808cb5b2ecd055012b3607a6d7f8487a61317e975a5ee6416"
     end
   end
 
